@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #000000;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+#root {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 500;
+  margin: 20px 0;
+}
+
+.widgets {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.widget-card {
+  width: 230px;
+  padding: 20px;
+  border: 2px solid #ddd;
+  border-radius: 14px;
+}
+
+.widget-card h2 {
+  margin: 0 0 15px;
+  font-weight: 500;
+}
+
+.widget-card img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+}
+
+.mood {
+  color: #6b5b7b;
+  margin: 15px 0;
+}
+
+.widget-card button {
+  padding: 3px 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
